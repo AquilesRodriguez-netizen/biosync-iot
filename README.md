@@ -23,3 +23,9 @@
 2. Abre `firmware/biosyncesp32/biosyncesp32.ino` y completa tus credenciales Wi-Fi (2.4 GHz), la IP del servidor y tu `API_KEY`.
 3. Calibra las constantes `HUM_RAW_SECO` y `HUM_RAW_MOJADO` según las lecturas de tu sensor capacitivo.
 4. Sube el firmware a la placa **DOIT ESP32 DEVKIT V1** y abre el Monitor Serie a `115200` baudios.
+
+## Integración y Contexto del Proyecto
+Proyecto desarrollado en equipo para la asignatura *Proyecto en TICs I* (Ingeniería Civil en Informática y Telecomunicaciones, UDP).
+
+- **Mi rol:** Diseño e integración de hardware (ESP32 y sensores), desarrollo completo del firmware en C++, lógica de filtrado/semáforo autónomo y comunicación de telemetría vía API REST (JSON).
+- **Interfaz Web (Dashboard):** Desarrollada en un repositorio complementario disponible en [biosync-frontend](https://github.com/B3-njamin/biosync-frontend).
