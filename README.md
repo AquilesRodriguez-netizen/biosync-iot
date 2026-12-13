@@ -1,6 +1,6 @@
 # BioSync — Sistema IoT de Monitoreo para Compostaje Doméstico
 
-**BioSync** es un kit *retrofit* basado en **ESP32** diseñado para transformar cualquier compostera doméstica tradicional (200 a 500 L) en un sistema inteligente. Monitorea en tiempo real temperatura, humedad del sustrato y gases nocivos para mantener un compostaje aeróbico saludable y prevenir malos olores o plagas.
+**BioSync** es un kit *retrofit* basado en **ESP32** diseñado para transformar cualquier compostera doméstica tradicional en un sistema inteligente. Monitorea en tiempo real temperatura, humedad del sustrato y gases nocivos para mantener un compostaje aeróbico saludable y prevenir malos olores o plagas.
 
 ## Características principales
 - **Monitoreo continuo con filtrado:** Lectura de sensores cada 1 segundo con promedio móvil (reduce falsos positivos) y envío de telemetría vía **HTTP POST (JSON)** cada 3 segundos.
